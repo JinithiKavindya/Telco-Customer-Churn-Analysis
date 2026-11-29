@@ -1,0 +1,7 @@
+ SeniorCitizen        tenure      MonthlyCharges    TotalCharges    num_addon_services
+ Min.   :0.0000   Min.   : 0.00   Min.   : 18.25   Min.   :   0.0   Min.   :0.000     
+ 1st Qu.:0.0000   1st Qu.: 9.00   1st Qu.: 35.50   1st Qu.: 398.6   1st Qu.:0.000     
+ Median :0.0000   Median :29.00   Median : 70.35   Median :1394.5   Median :2.000     
+ Mean   :0.1621   Mean   :32.37   Mean   : 64.76   Mean   :2279.7   Mean   :2.038     
+ 3rd Qu.:0.0000   3rd Qu.:55.00   3rd Qu.: 89.85   3rd Qu.:3786.6   3rd Qu.:3.000     
+ Max.   :1.0000   Max.   :72.00   Max.   :118.75   Max.   :8684.8   Max.   :6.000     
