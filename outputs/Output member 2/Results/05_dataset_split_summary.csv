@@ -1,0 +1,3 @@
+"Dataset","Customers","Churn_No","Churn_Yes","Percentage","Churn_Rate"
+"Training",5636,4140,1496,80.02,26.54
+"Testing",1407,1034,373,19.98,26.51
