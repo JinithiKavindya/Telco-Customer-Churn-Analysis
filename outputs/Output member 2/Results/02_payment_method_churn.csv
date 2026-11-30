@@ -1,0 +1,5 @@
+"PaymentMethod","Customers","Churned","Churn_Rate"
+"Bank transfer (automatic)",1544,258,0.167098445595855
+"Credit card (automatic)",1522,232,0.152431011826544
+"Electronic check",2365,1071,0.452854122621564
+"Mailed check",1612,308,0.19106699751861

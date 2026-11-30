@@ -1,0 +1,2 @@
+"Model","Accuracy","Precision","Recall","F1_Score","Sensitivity","Specificity"
+"Logistic Regression",0.807391613361763,0.664516129032258,0.552278820375335,0.603221083455344,0.552278820375335,0.899419729206963

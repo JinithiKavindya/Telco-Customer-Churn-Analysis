@@ -1,0 +1,13 @@
+"monthly_charge_band","Contract","Customers","Churned","Churn_Rate"
+"Band_1","Month-to-month",723,181,0.250345781466113
+"Band_1","One year",394,12,0.0304568527918782
+"Band_1","Two year",645,5,0.00775193798449612
+"Band_2","Month-to-month",1109,395,0.356176735798016
+"Band_2","One year",371,32,0.0862533692722372
+"Band_2","Two year",286,7,0.0244755244755245
+"Band_3","Month-to-month",1173,625,0.532821824381927
+"Band_3","One year",262,29,0.110687022900763
+"Band_3","Two year",322,5,0.015527950310559
+"Band_4","Month-to-month",870,454,0.52183908045977
+"Band_4","One year",446,93,0.208520179372197
+"Band_4","Two year",442,31,0.0701357466063348
