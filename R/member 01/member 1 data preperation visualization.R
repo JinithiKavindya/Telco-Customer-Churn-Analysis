@@ -1,6 +1,4 @@
 
-# Member 01: DATA PREPARATION AND VISUALIZATION
-# Install packages
 required_packages <- c("tidyverse")
 
 for (pkg in required_packages) {
