@@ -1,0 +1,3 @@
+"Model","Variables","Average_Silhouette","ARI_Against_Original"
+"Original Three Variables",3,0.416262358917228,1
+"Reduced Two Variables",2,0.410660990399717,0.455617578361035
