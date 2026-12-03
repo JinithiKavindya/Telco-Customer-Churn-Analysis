@@ -1,0 +1,7 @@
+"Cluster","Variable","Standardized_Mean"
+"1","tenure",-0.501068665696367
+"1","MonthlyCharges",-0.611248164931116
+"1","num_addon_services",-0.727642417993507
+"2","tenure",0.637694358666162
+"2","MonthlyCharges",0.777916348011718
+"2","num_addon_services",0.926047659427689
